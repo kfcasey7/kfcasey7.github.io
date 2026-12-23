@@ -1,5 +1,5 @@
 {
-  "title": "Low-Cost 3D-Printed Humanoid Legs",
+  "title": "Hart 3: Low-Cost 3D-Printed Humanoid Legs",
   "year": "senior",
   "order": 1,
   "course": "Senior capstone",
@@ -28,10 +28,10 @@
   "gallery": [
     {
       "file": "/media/humanoid-legs/block-diagram.webp",
-      "thumb": "/media/humanoid-legs/block-diagram-thumb.webp",
-      "poster": "",
+      "caption": "System block diagram for the humanoid legs",
       "alt": "System block diagram for the humanoid legs",
-      "caption": "System block diagram for the humanoid legs"
+      "poster": "",
+      "thumb": "/media/humanoid-legs/block-diagram-thumb.webp"
     }
   ],
   "videos": [],
