@@ -19,8 +19,14 @@
     "WSL2",
     "Meshcat"
   ],
+  "cover": null,
   "coverIcon": "book",
   "gallery": [],
   "videos": [],
-  "links": []
+  "links": [
+    {
+      "label": "Project Website",
+      "url": "https://sites.google.com/view/robo-303/home?authuser=0"
+    }
+  ]
 }
